@@ -2,7 +2,7 @@
 <sub><a href='https://pypi.python.org/pypi/nn-dup'><img src='https://img.shields.io/pypi/v/nn-dup.svg'/></a> <a href="https://pepy.tech/project/nn-dup"><img alt="GitHub release" src="https://static.pepy.tech/badge/nn-dup"></a><br/>
 short alias <a href='https://pypi.python.org/pypi/ldup'>ldup</a></sub>
 
-The original version of the NN-Dup project was created by <strong>Waleed Khalid</strong> at the Computer Vision Laboratory, University of Würzburg, Germany.
+The original version of the NN-Dup project was created by <strong>Waleed Khalid</strong> at the Computer Vision Laboratory, University of Würzburg, Germany, under the supervision and technical guidance of Dr. D. Ignatov, whose foundational work established the basis for the project.
 
 ## 📖 Overview
 
@@ -321,3 +321,5 @@ If you use this pipeline, please consider citing:
 - Built for the <a href='https://github.com/ABrain-One/nn-dataset'>LEMUR dataset</a> and <a href='https://github.com/ABrain-One/nn-gpt'>NNGPT</a> projects
 - Developed at the Computer Vision Laboratory, University of Würzburg
 - Part of the ABrain One research initiative
+
+#### The idea and leadership of Dr. D. Ignatov
